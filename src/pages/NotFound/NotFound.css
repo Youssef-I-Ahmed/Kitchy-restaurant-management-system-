@@ -1,0 +1,30 @@
+.notfound-container {
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.notfound-code {
+  font-size: 80px;
+  margin-bottom: 10px;
+}
+
+.notfound-text {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #888;
+}
+    
+.notfound-btn {
+  padding: 12px 24px;
+  background: #ff4500;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.notfound-btn:hover {
+  opacity: 0.9;
+}

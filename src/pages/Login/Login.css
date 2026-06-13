@@ -1,0 +1,217 @@
+/* ============================================
+   🔐 LOGIN PAGE — KITCHY
+   ============================================ */
+
+/* ── Container ── */
+.login-container {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* ── Video Background ── */
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120%;
+  height: 120%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  filter: blur(3px) brightness(0.5);
+  z-index: 0;
+}
+
+/* ── Overlay (dynamic from variables) ── */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: var(--hero-overlay);
+  z-index: 1;
+}
+
+/* ── Login Card ── */
+.login-card {
+  position: relative;
+  z-index: 2;
+
+  background: var(--bg-card);
+  color: var(--text-primary);
+
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  padding: 40px;
+  border-radius: 16px;
+  width: 340px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+
+  animation: fadeIn 0.6s ease;
+}
+
+/* ── Animation ── */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Title ── */
+.login-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ── Inputs ── */
+.login-input {
+  padding: 14px;
+  border-radius: 10px;
+
+  border: 1px solid var(--text-gray);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+
+  font-size: 14px;
+  transition: var(--transition);
+}
+
+/* placeholder */
+.login-input::placeholder {
+  color: var(--text-dim);
+}
+
+/* focus */
+.login-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px var(--color-primary-glow);
+}
+
+/* ── Button ── */
+.login-btn {
+  padding: 14px;
+
+  background: var(--color-primary-gradient);
+  border: none;
+  border-radius: 10px;
+
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+/* hover */
+.login-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* disabled */
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ── Error ── */
+.login-error {
+  color: red;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .login-card {
+    width: 90%;
+    padding: 30px;
+  }
+}
+/* ── Portfolio Demo Access ── */
+.demo-login-panel {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 14px;
+}
+
+.demo-login-panel__header,
+.demo-login-panel__row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.demo-login-panel__header span {
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.demo-login-panel__guest,
+.demo-login-panel__row button,
+.demo-login-panel__reset {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 10px 12px;
+  transition: var(--transition);
+}
+
+.demo-login-panel__guest {
+  background: rgba(255, 107, 26, 0.14);
+  color: var(--color-primary);
+}
+
+.demo-login-panel__row button {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.demo-login-panel__reset {
+  background: transparent;
+  color: var(--text-dim);
+  padding: 7px 9px;
+}
+
+.demo-login-panel__row select {
+  background: var(--bg-secondary);
+  border: 1px solid var(--text-gray);
+  border-radius: 10px;
+  color: var(--text-primary);
+  flex: 1;
+  font-size: 12px;
+  padding: 10px;
+}
+
+.demo-login-panel button:hover {
+  transform: translateY(-1px);
+}
+
+.demo-login-panel small {
+  color: var(--text-dim);
+  font-size: 11px;
+  line-height: 1.5;
+}
